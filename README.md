@@ -66,5 +66,6 @@ The following is a step-by-step explanation of how the chatbot works:
 5. The `get_response()` function gets the response for the predicted class.
 6. The response is displayed to the user.
 
+....
 
 
